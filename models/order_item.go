@@ -9,4 +9,6 @@ type OrderItem struct {
 	Quantity  int64     `json:"quantity"`
 	CreatedAt time.Time `json:"created_at"`
 	UpdatedAt time.Time `json:"updated_at"`
+
+	Product *Product `json:"product,omitzero" model:"belongs_to"`
 }
