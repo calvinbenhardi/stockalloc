@@ -9,7 +9,7 @@ import (
 func createOrdersTable(ctx context.Context) error {
 	return schema.Create(ctx, "orders", func(table *schema.Blueprint) {
 		table.ID()
-		table.String("status").Default("status")
+		table.String("status").Default("pending")
 		table.Timestamps()
 	})
 }
